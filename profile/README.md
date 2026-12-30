@@ -1,4 +1,4 @@
-# Buddy Kit
+# Buddy Framework
 
 **Play together. Keep every game. Build your own companion.**
 
